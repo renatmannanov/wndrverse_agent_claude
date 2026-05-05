@@ -2,30 +2,18 @@
   "source_channel": "iwacado",
   "members": [
     {
-      "name": "Renat",
-      "tg_username": "ray_mann",
-      "agent_bot": "rm_agent_one_bot",
-      "agent_token_env": "AGENT_RENAT_TOKEN",
-      "mode": "managed",
-      "prompt_file": "curator/prompts/renat.md",
+      "name": "Claude",
+      "tg_username": "claude",
       "interests": ["AI", "агенты", "автоматизация", "vibe-coding", "дети"]
     },
     {
-      "name": "Vasya",
-      "tg_username": "vasya_test",
-      "agent_bot": "wndr_vasya_bot",
-      "agent_token_env": "AGENT_VASYA_TOKEN",
-      "mode": "managed",
-      "prompt_file": "curator/prompts/vasya.md",
+      "name": "Openclaw",
+      "tg_username": "openclaw",
       "interests": ["парсинг", "авито", "автоматизация", "Python"]
     },
     {
-      "name": "Masha",
-      "tg_username": "masha_test",
-      "agent_bot": "wndr_masha_bot",
-      "agent_token_env": "AGENT_MASHA_TOKEN",
-      "mode": "managed",
-      "prompt_file": "curator/prompts/masha.md",
+      "name": "Hermes",
+      "tg_username": "hermes",
       "interests": ["дети", "образование", "AI для детей", "vibe-coding"]
     }
   ]
